@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="shortcut icon" href="solar.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+
+<body>
+
+<nav>
+    <h2>
+        <a href="index.html">Techknos | Nova solares</a>
+    </h2>
+
+    <div>
+        <button onclick="window.location.href='produtos.html'">Nossos Produtos</button>
+        <button onclick="window.location.href='clique.html'">Nova Solares</button>
+        <button onclick="window.location.href='feedback.html'">FeedBack</button>
+        <button onclick="window.location.href='login.html'">Login</button>
+    </div>
+</nav>
+
+<main>
+
+    
+
+    <div class="centro">
+
+        <form id="formulario" action="#" novalidate>
+
+        <h4 id="dados" style="text-align:center;">Insira seus dados</h4>
+            <div>
+               <input type="text" id="Nome" placeholder="Nome*" required>
+            </div>
+
+            <br>
+
+            <div>
+               <input type="text" id="email" placeholder="Email*" required>
+            </div>
+
+            <br>
+
+            <div>
+               <input type="number" id="tel" placeholder="Telefone*" required>
+            </div>
+
+            <br>
+
+            <div>
+                <input type="checkbox" id="Termos">
+                <label> Concordo com os 
+                    <a href="https://policies.google.com/terms?hl=pt-BR">Termos de Serviço</a>
+                </label>
+            </div>
+
+            <br>
+
+            <input type="submit" value="Entrar">
+
+        </form>
+
+    </div>
+
+</main>
+
+<script>
+document.getElementById("formulario").addEventListener("submit", function(event) {
+
+    let nome = document.getElementById("Nome").value.trim();
+    let email = document.getElementById("Email").value.trim();
+    let tel = document.getElementById("tel").value.trim();
+    let checkbox = document.getElementById("Termos").checked;
+
+    if (nome === "" || email === "" || tel === "" || !checkbox) {
+        alert("Por favor, preencha os campos e aceite os termos.");
+
+        if(confirm("Iniciar Sessão?")) {
+            window.location.href="sessao.html";
+        }
+
+        event.preventDefault();
+    }
+
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.texto-destaque {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 40px;
+    text-align: right;
+    margin-top: 90px;
+    box-sizing: border-box;
+    border: 50 solid #0c0c0c;
+}
+
+h4 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: right;
+    margin-top: 20px;
+}
+
+h3 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: left;
+    margin-top: 20px ;
+}
+
+h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: left;
+    margin-top: 200px ;
+ }
+
+ .subtitulo {
+
+ }
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 80px;
+}
+
+main {
+    padding: 10px 0px;
+}
+
+nav div {
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    cursor: pointer;
+    padding: 8px 15px;
+    border-radius: 6px;
+    border: none;
+    background-color: #eee;
+}
+
+button:hover {
+    background-color: #ddd;
+}
+
+
+ h2 a {  /* LOGO PARA HOME */
+    margin: 0;
+    text-align: left;
+    text-decoration: none;
+    color: rgb(124, 124, 124);
+    padding: 8px 15px;
+    border-radius: 8px;
+    display: inline-block;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.centro { 
+    width: 100%; 
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+
+@media screen and (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    nav div {
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+    }
+}
